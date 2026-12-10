@@ -1,0 +1,6 @@
+url,rel,score,verdict,failing
+/,index.html,82,WORTHY,sitemap;title;meta_description;structured_data
+/404/,404/index.html,48,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data;soft_404
+/category/uncategorized/,category/uncategorized/index.html,62,NOT-INDEXABLE,canonical;sitemap;click_depth;word_count;title;meta_description;structured_data
+/feed/,feed/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/hello-world/,hello-world/index.html,71,FIX-FIRST,sitemap;click_depth;word_count;title;meta_description;structured_data
